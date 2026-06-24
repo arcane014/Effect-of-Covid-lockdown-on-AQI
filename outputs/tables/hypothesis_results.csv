@@ -1,0 +1,5 @@
+Test,Statistic,p_value,Reject_H0
+Shapiro-Wilk (normality),0.9472,0.3266,N/A (normality check)
+One-sample t-test (one-sided),2.531,0.0102,Yes
+Wilcoxon signed-rank (one-sided),166.0,0.0107,Yes
+"Permutation (sign-flip, B=10000)",10.0641,0.0096,Yes

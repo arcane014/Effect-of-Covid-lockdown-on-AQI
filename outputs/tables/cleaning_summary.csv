@@ -1,0 +1,6 @@
+stage,rows
+raw_rows_estimated,71862029
+stations_skipped,0
+stations_processed,546
+monthly_rows_combined,24882
+after_station_validity_filter,14931

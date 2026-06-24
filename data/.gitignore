@@ -1,0 +1,5 @@
+stations/
+*.parquet
+*.zip
+*.csv
+!stations.csv

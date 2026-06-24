@@ -1,0 +1,31 @@
+# Raw data (large, downloaded via 00_download.py)
+data/stations/
+archive (1)/
+
+# Root-level duplicate
+stations.csv
+
+# Claude session data
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary formats
+*.parquet
+*.zip
+*.h5
