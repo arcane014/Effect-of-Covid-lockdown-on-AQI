@@ -2,7 +2,7 @@
 data/stations/
 archive (1)/
 
-# Root-level duplicate
+# Duplicate file at root
 stations.csv
 
 # Claude session data
